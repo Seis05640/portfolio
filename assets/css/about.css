@@ -9,6 +9,7 @@
   width: 300px;
   height: 300px;
   border-radius: 50%;
+  object-fit: cover;
   background: var(--accent);
   display: flex;
   align-items: center;
