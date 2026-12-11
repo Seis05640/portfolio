@@ -1,0 +1,57 @@
+/* Hallmark · v2.0.0 · theme: custom · posture: committed · hero: settled · shape: long document · job: hire
+   nav: solid surface bar, wordmark left, six links, theme toggle right, no hairline
+   footer: single centred line on ink
+   critique: P3 H3 E4 S3 R4 V3 · weakest: S, generic portfolio anatomy; kept the real record (GPA, certifications, projects) as the content
+   waivers: none */
+:root {
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ink: #333333;
+  --muted: #555555;
+  --faint: #666666;
+  --accent: #4c51bf;
+  --accent-deep: #3f3d99;
+  --accent-soft: #e1e8ff;
+  --accent-wash: rgba(76, 81, 191, 0.08);
+  --on-accent: #f8faff;
+  --surface: #fbfcff;
+  --surface-alt: #f8f9ff;
+  --border: #e1e8ff;
+  --shadow-nav: 0 4px 20px rgba(0, 0, 0, 0.1);
+  --shadow-card: 0 5px 15px rgba(0, 0, 0, 0.1);
+  --shadow-card-hover: 0 10px 25px rgba(0, 0, 0, 0.15);
+  --shadow-btn: 0 5px 15px rgba(76, 81, 191, 0.35);
+  --shadow-btn-hover: 0 8px 20px rgba(76, 81, 191, 0.45);
+  --shadow-about: 0 20px 40px rgba(76, 81, 191, 0.3);
+  --shadow-title: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  --ghost-border: rgba(248, 250, 255, 0.6);
+  --icon-phone: #34a853;
+  --icon-mail: #ea4335;
+  --icon-github: #171515;
+  --icon-linkedin: #0077b5;
+}
+body.dark-mode {
+  --dark-bg: #1a202c;
+  --dark-surface: #23283a;
+  --dark-surface-2: #2a2a2a;
+  --dark-surface-3: #2c2f3a;
+  --dark-nav: #1c1f26;
+  --dark-border: #4a5568;
+  --dark-border-2: #444444;
+  --dark-ink: #e2e8f0;
+  --dark-ink-strong: #f7f9fd;
+  --dark-ink-card: #f0f0f0;
+  --dark-muted: #a0aec0;
+  --dark-faint: #aaaaaa;
+  --dark-accent: #90cdf4;
+  --dark-accent-hover: #b794f4;
+  --dark-accent-strong: #84b6f4;
+  --dark-school: #a5b4fc;
+  --dark-details: #e5e7eb;
+  --dark-degree: #f9fafb;
+  --dark-link: #66b2ff;
+  --dark-stat-ink: #e0e0e0;
+  --dark-shadow-card: 0 4px 10px rgba(0, 0, 0, 0.4);
+  --dark-nav-border: rgba(144, 205, 244, 0.1);
+  --dark-hover-wash: rgba(144, 205, 244, 0.1);
+  --dark-close-bg: rgba(255, 255, 255, 0.08);
+}
