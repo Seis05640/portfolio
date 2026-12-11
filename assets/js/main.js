@@ -7,10 +7,12 @@ if (hamburger && navMenu) {
   const openMenu = () => {
     navMenu.classList.add("open");
     document.body.classList.add("no-scroll");
+    hamburger.setAttribute("aria-expanded", "true");
   };
   const closeMenu = () => {
     navMenu.classList.remove("open");
     document.body.classList.remove("no-scroll");
+    hamburger.setAttribute("aria-expanded", "false");
   };
   const toggleMenu = () => {
     if (navMenu.classList.contains("open")) closeMenu(); else openMenu();
@@ -74,18 +76,15 @@ const theme = {
 // set early so no page flashes / CSS is made aware
 reflectPreference();
 
-window.onload = () => {
-  // set on load so screen readers can see latest value on the button
-  reflectPreference();
-
-  // now this script can find and listen for clicks on the control
-  document.querySelector('#theme-toggle')?.addEventListener('click', onClick);
-};
+// This script sits after the button in the DOM, so attach now instead of
+// waiting for window.onload (which stalls on images and the font CDN).
+document.querySelector('#theme-toggle')?.addEventListener('click', onClick);
 
 // sync with system changes
 window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ({matches: isDark}) => {
+  if (localStorage.getItem(storageKey)) return; // visitor already chose; keep it
   theme.value = isDark ? 'dark' : 'light';
-  setPreference();
+  reflectPreference();
 });
 
 // Smooth scrolling for anchor links
@@ -98,3 +97,10 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     }
   });
 });
+
+// Project category filter (buttons in index.html call this)
+function filterProjects(category) {
+  document.querySelectorAll('#project-list .skill-category').forEach((card) => {
+    card.style.display = category === 'all' || card.dataset.category === category ? '' : 'none';
+  });
+}
