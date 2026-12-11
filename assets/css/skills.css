@@ -5,17 +5,18 @@
   gap: 2rem;
 }
 .skill-category {
-  background: #f8f9ff;
+  background: var(--surface-alt);
+  color: var(--ink);
   padding: 2rem;
   border-radius: 15px;
-  border: 2px solid #e1e8ff;
+  border: 2px solid var(--border);
   transition: transform 0.3s ease;
 }
 .skill-category:hover {
   transform: translateY(-5px);
 }
 .skill-category h3 {
-  color: #667eea;
+  color: var(--accent);
   margin-bottom: 1rem;
   font-size: 1.3rem;
 }
@@ -25,8 +26,8 @@
   gap: 0.5rem;
 }
 .skill-tag {
-  background: #667eea;
-  color: white;
+  background: var(--accent);
+  color: var(--on-accent);
   padding: 0.5rem 1rem;
   border-radius: 20px;
   font-size: 0.85rem;

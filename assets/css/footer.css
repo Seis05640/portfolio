@@ -1,7 +1,7 @@
 /* Footer Styles */
 footer {
-  background: #333;
-  color: white;
+  background: var(--ink);
+  color: var(--on-accent);
   text-align: center;
   padding: 2rem 0;
 }

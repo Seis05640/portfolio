@@ -12,23 +12,31 @@
   flex-wrap: wrap;
 }
 .contact-item {
-  background: #f8f9ff;
+  background: var(--surface-alt);
   padding: 1.5rem;
   border-radius: 15px;
-  border: 2px solid #e1e8ff;
+  border: 2px solid var(--border);
   text-decoration: none;
-  color: #333;
-  transition: all 0.3s ease;
+  color: var(--ink);
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
   min-width: 200px;
   display: flex;
   align-items: center;
   gap: 0.5rem;
 }
 .contact-item:hover {
-  background: #667eea;
-  color: white;
+  background: var(--accent);
+  color: var(--on-accent);
   transform: translateY(-5px);
 }
+.contact-item:hover i {
+  color: var(--on-accent);
+}
+.ic-phone { color: var(--icon-phone); }
+.ic-mail { color: var(--icon-mail); }
+.ic-github { color: var(--icon-github); }
+.ic-linkedin { color: var(--icon-linkedin); }
+.ic-pin { color: var(--icon-mail); }
 
 /* Mobile Responsive */
 @media (max-width: 768px) {

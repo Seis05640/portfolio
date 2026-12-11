@@ -2,13 +2,13 @@
 .hero {
   padding: 120px 0 80px;
   text-align: center;
-  color: white;
+  color: var(--on-accent);
 }
 .hero h1 {
   font-size: 3.5rem;
   margin-bottom: 1rem;
   font-weight: 700;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  text-shadow: var(--shadow-title);
 }
 .subtitle {
   font-size: 1.3rem;
@@ -23,20 +23,28 @@
 }
 .cta-button {
   display: inline-block;
-  background: rgba(255, 255, 255, 0.2);
-  color: white;
-  padding: 12px 30px;
+  background: var(--on-accent);
+  color: var(--accent);
+  padding: 12px 28px;
   border-radius: 50px;
   text-decoration: none;
   font-weight: 600;
-  transition: all 0.3s ease;
-  backdrop-filter: blur(10px);
-  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+  border: 2px solid var(--on-accent);
   margin: 0 0.5rem 1rem 0.5rem;
 }
 .cta-button:hover {
-  background: rgba(255, 255, 255, 0.3);
+  background: var(--accent-deep);
+  color: var(--on-accent);
   transform: translateY(-2px);
+}
+.cta-button.resume-download {
+  background: transparent;
+  color: var(--on-accent);
+  border-color: var(--ghost-border);
+}
+.cta-button.resume-download:hover {
+  border-color: var(--on-accent);
 }
 
 /* Mobile Responsive */
@@ -61,7 +69,7 @@
     display: block;
     margin: 0.5rem auto;
     max-width: 250px;
-    padding: 14px 24px;
+    padding: 16px 24px;
   }
 }
 @media (max-width: 480px) {
