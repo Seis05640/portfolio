@@ -17,7 +17,7 @@
         </div>
       </div>
   <nav>
-    <ul class="nav-menu">
+    <ul class="nav-menu" id="primary-nav">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -25,7 +25,7 @@
       <li><a href="#certifications">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <button class="hamburger" id="hamburger" aria-label="Open navigation menu">
+    <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
       <span></span><span></span><span></span>
     </button>
     <button class="menu-close" id="menu-close" aria-label="Close navigation menu">&#10005;</button>
@@ -179,20 +179,20 @@
             <div class="container">
                 <div class="sec-head"><h2 class="section-title">Certifications</h2></div>
                 <div class="certifications-grid">
-                    <a href="https://example.com/certificate1.pdf" target="_blank" class="certification-link">
+                    <div class="certification-link">
                     <div class="certification-card">
                         <div class="certification-name">Cyber Security and Ethical Hacking</div>
                         <div class="certification-issuer">Rinex</div>
                         <div class="certification-date">March 2024</div>
                     </div>
-                    </a>
-                    <a href="https://example.com/certificate1.pdf" target="_blank" class="certification-link">
+                    </div>
+                    <div class="certification-link">
                     <div class="certification-card">
                         <div class="certification-name">Internship for Cyber Security</div>
                         <div class="certification-issuer">Rinex</div>
                         <div class="certification-date">April 2024</div>
                     </div>
-                    </a>
+                    </div>
                     <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=8CA7BD35157A9134BE77BB6FF1532FAA8777F6E516518A3FADDB6190F2507367" target="_blank" class="certification-link">
                         <div class="certification-card">
                         <div class="certification-name">OCI Cloud Foundation Associate</div>
@@ -239,8 +239,7 @@
                 <div class="certification-name">How I Built My First AI Project</div>
                 <div class="certification-date">June 2025</div>
                 <p>A step-by-step breakdown of my journey in ML project development.</p>
-                <a href="blog/post1.html">Read More</a>
-            </div>
+                            </div>
         </div>
     </div>
 </section>
