@@ -103,4 +103,9 @@ function filterProjects(category) {
   document.querySelectorAll('#project-list .skill-category').forEach((card) => {
     card.style.display = category === 'all' || card.dataset.category === category ? '' : 'none';
   });
+  document.querySelectorAll('.filter-group .button').forEach((btn) => {
+    const active = btn.getAttribute('onclick')?.includes(`'${category}'`);
+    btn.classList.toggle('is-active', !!active);
+    btn.setAttribute('aria-pressed', String(!!active));
+  });
 }

@@ -2,95 +2,72 @@
 .about-content {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-  gap: 4rem;
-  align-items: center;
+  gap: var(--space-2xl);
+  align-items: start;
 }
 .about-image {
   width: 300px;
   height: 300px;
-  border-radius: 50%;
+  max-width: 100%;
   object-fit: cover;
-  background: var(--accent);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 4rem;
-  color: var(--on-accent);
-  font-weight: 700;
-  margin: 0 auto;
-  box-shadow: var(--shadow-about);
+  outline: var(--rule-hair) solid var(--color-rule-2);
+  outline-offset: -1px;
+  filter: grayscale(1) contrast(1.08);
 }
 .about-text {
-  font-size: 1.1rem;
-  line-height: 1.8;
-  color: var(--on-accent);
+  color: var(--color-ink-2);
+  line-height: 1.65;
+}
+.about-text p + p {
+  margin-top: var(--space-md);
 }
 .about-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-  margin-top: 2rem;
+  gap: var(--space-lg);
+  margin-top: var(--space-xl);
 }
 .stat {
-  text-align: center;
-  padding: 1.5rem;
-  background: var(--surface-alt);
-  border-radius: 15px;
-  border: 2px solid var(--border);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  text-align: left;
+  padding-top: var(--space-md);
+  border-top: var(--rule-hair) solid var(--color-rule-2);
 }
 .stat-number {
-  font-size: 2rem;
-  font-weight: 700;
-  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  line-height: 1.1;
+  color: var(--color-ink);
   font-variant-numeric: tabular-nums;
 }
 .stat-label {
-  color: var(--faint);
-  font-size: 0.9rem;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  margin-top: var(--space-3xs);
 }
 
 /* Mobile Responsive */
 @media (max-width: 768px) {
   .about-content {
     grid-template-columns: minmax(0, 1fr);
-    gap: 2rem;
-    text-align: center;
+    gap: var(--space-xl);
   }
   .about-image {
-    width: 250px;
-    height: 250px;
-    font-size: 3rem;
-  }
-  .about-text {
-    font-size: 1rem;
+    width: 240px;
+    height: 240px;
   }
   .about-stats {
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
-    margin-top: 1.5rem;
-  }
-  .stat {
-    padding: 1.2rem;
-  }
-  .stat-number {
-    font-size: 1.8rem;
+    gap: var(--space-md);
+    margin-top: var(--space-lg);
   }
 }
 @media (max-width: 480px) {
   .about-image {
     width: 200px;
     height: 200px;
-    font-size: 2.5rem;
   }
   .about-stats {
     grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-  .stat {
-    padding: 1rem;
-  }
-  .stat-number {
-    font-size: 1.6rem;
   }
 }

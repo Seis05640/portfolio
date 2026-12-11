@@ -1,0 +1,123 @@
+{
+ "v": 1,
+ "at": "2026-12-11T17:41:48.341Z",
+ "scope": "page",
+ "summary": {
+  "fails": 0,
+  "reflex": 0,
+  "warns": 0
+ },
+ "files": {
+  "index.html": {
+   "handlers": [
+    "onclick=\"filterProjects('all')\"",
+    "onclick=\"filterProjects('iot')\"",
+    "onclick=\"filterProjects('ml')\""
+   ],
+   "links": [
+    "#about",
+    "#certifications",
+    "#contact",
+    "#education",
+    "#home",
+    "#skills",
+    "https://catalog-education.oracle.com/pls/certview/sharebadge?id=0A0ADAA7BDD5444F68DACA876688964A97AE86E5EDBF71A6D2953C20FB334FA3",
+    "https://catalog-education.oracle.com/pls/certview/sharebadge?id=8CA7BD35157A9134BE77BB6FF1532FAA8777F6E516518A3FADDB6190F2507367",
+    "https://github.com/seis05640",
+    "https://linkedin.com/in/Seis05640",
+    "https://www.credly.com/badges/11b224ff-0c5a-4a0d-9ad8-e307053b8311/linked_in?t=svqfm9",
+    "https://www.credly.com/badges/182b05be-9eaf-4312-81c7-92c15b5f1be1/public_url",
+    "https://www.credly.com/badges/7205d123-ade9-47ef-a9e5-5745bbcf9e07/public_url",
+    "mailto:seis05640@gmail.com",
+    "resume_sriram_r.pdf",
+    "tel:6374145441"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "about",
+    "blog",
+    "certifications",
+    "contact",
+    "education",
+    "hamburger",
+    "home",
+    "menu-close",
+    "moon-mask",
+    "primary-nav",
+    "project-list",
+    "projects",
+    "skills",
+    "theme-toggle"
+   ],
+   "scripts": [
+    "assets/js/main.js"
+   ]
+  }
+ },
+ "wiring": {
+  "handlers": [
+   "onclick=\"filterProjects('all')\"",
+   "onclick=\"filterProjects('iot')\"",
+   "onclick=\"filterProjects('ml')\""
+  ],
+  "links": [
+   "#about",
+   "#certifications",
+   "#contact",
+   "#education",
+   "#home",
+   "#skills",
+   "https://catalog-education.oracle.com/pls/certview/sharebadge?id=0A0ADAA7BDD5444F68DACA876688964A97AE86E5EDBF71A6D2953C20FB334FA3",
+   "https://catalog-education.oracle.com/pls/certview/sharebadge?id=8CA7BD35157A9134BE77BB6FF1532FAA8777F6E516518A3FADDB6190F2507367",
+   "https://github.com/seis05640",
+   "https://linkedin.com/in/Seis05640",
+   "https://www.credly.com/badges/11b224ff-0c5a-4a0d-9ad8-e307053b8311/linked_in?t=svqfm9",
+   "https://www.credly.com/badges/182b05be-9eaf-4312-81c7-92c15b5f1be1/public_url",
+   "https://www.credly.com/badges/7205d123-ade9-47ef-a9e5-5745bbcf9e07/public_url",
+   "mailto:seis05640@gmail.com",
+   "resume_sriram_r.pdf",
+   "tel:6374145441"
+  ],
+  "fields": [],
+  "hooks": [],
+  "ids": [
+   "about",
+   "blog",
+   "certifications",
+   "contact",
+   "education",
+   "hamburger",
+   "home",
+   "menu-close",
+   "moon-mask",
+   "primary-nav",
+   "project-list",
+   "projects",
+   "skills",
+   "theme-toggle"
+  ]
+ },
+ "scripts": {
+  "index.html": {
+   "queried": [
+    "#hamburger",
+    "#menu-close",
+    "#project-list .skill-category",
+    "#theme-toggle",
+    ".nav-menu",
+    "a",
+    "a[href^=\"#\"]"
+   ],
+   "hooked": [
+    "#hamburger",
+    "#menu-close",
+    "#project-list .skill-category",
+    "#theme-toggle",
+    ".nav-menu"
+   ],
+   "hides": false
+  }
+ },
+ "pages": {}
+}

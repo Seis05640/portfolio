@@ -1,5 +1,9 @@
-/* Hallmark · v2.0.0 · theme: custom · posture: committed · hero: settled · job: hire · nav: solid surface bar, no hairline · footer: single centred line on ink */
+/* Hallmark · shape: Specimen Book · genre: editorial · theme: Specimen (deal 1/3, seed personal-portfolio-helps-visitors-0734·1fdfbff3·2026-12-11·r0) · redesign: full
+ * hero: Poster (/) · nav: edge-aligned wordmark and links on paper, no hairline · footer: ink band, one centred line · imagery: one portrait plate · signature: the name at poster size in Bodoni Moda over an italic role line
+ * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P3 H4 E4 S4 R4 V3 · weakest: V, a dealt theme carrying a kept page; earned by rebuilding the composition around the record — hairline cells, ruled rows, poster name */
 @import url('tokens.css');
+@import url('base.css');
 @import url('navbar.css');
 @import url('footer.css');
 @import url('about.css');
@@ -16,82 +20,41 @@
   padding: 0;
   box-sizing: border-box;
 }
-html, body {
-  overflow-x: clip;
+html {
+  scroll-behavior: smooth;
 }
 body {
-  font-family: var(--font-body);
-  background: var(--accent);
-  min-height: 100vh;
-  line-height: 1.6;
-  color: var(--on-accent);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  font-size: 1.0625rem;
+  transition: background-color var(--dur-short) ease, color var(--dur-short) ease;
 }
-h1, h2, .section-title {
-  text-wrap: balance;
-  overflow-wrap: break-word;
-  min-width: 0;
+h2 {
+  font-variation-settings: "opsz" var(--display-optical);
+}
+a {
+  color: var(--color-accent);
+}
+.section {
+  padding-block: var(--section-gap-s);
+}
+.section--band {
+  background: var(--color-paper-2);
+  color: var(--color-ink);
+}
+.sec-head {
+  margin-bottom: var(--space-xl);
 }
 .section-title::after {
   content: '';
   display: block;
-  width: 64px;
-  height: 4px;
-  margin: 12px auto 0;
-  border-radius: 2px;
-  background: var(--accent);
-}
-:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
+  width: 3.5rem;
+  height: 2px;
+  margin-top: var(--space-md);
+  background: var(--color-ink);
 }
 .button:active, .cta-button:active, .resume-download:active {
-  transform: translateY(0);
+  opacity: 0.85;
 }
 button:disabled {
   opacity: 0.55;
   cursor: not-allowed;
-}
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-html {
-  scroll-behavior: smooth;
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    transition: none !important;
-    animation: none !important;
-  }
-  html {
-    scroll-behavior: auto;
-  }
-}
-
-/* Global Mobile Responsive */
-@media (max-width: 768px) {
-  .container {
-    padding: 0 16px;
-  }
-  .section {
-    padding: 60px 0;
-  }
-  .section-title {
-    font-size: 2rem;
-    margin-bottom: 2rem;
-  }
-}
-@media (max-width: 480px) {
-  .container {
-    padding: 0 8px;
-  }
-  .section {
-    padding: 40px 0;
-  }
-  .section-title {
-    font-size: 1.8rem;
-    margin-bottom: 1.5rem;
-  }
 }

@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-12-11",
+  "target": "portfolio (5 static pages)",
+  "signals": {
+    "design_md": null,
+    "brand_spec": null,
+    "system": "assets/css/tokens.css (custom indigo #4c51bf, Inter) — framework-default look, not a named brand; replaced at full depth",
+    "stack": "static HTML/CSS/JS, no build, no package.json",
+    "product": "the site itself; index.html entry, main.js wiring (hamburger, theme toggle, project filter)"
+  },
+  "inventory": {
+    "real": ["name Sriram R", "AI & Data Science student, Anna University Regional Campus Coimbatore", "GPA 7.65", "5+ certifications (named, dated)", "education 2023-2027, Rinex cyber training 2023-2024", "projects: House Price Predictor, SmartMed Support, TNSTC Bus Delay Predictor, Real Estate Price Predictor", "contact: phone, email, GitHub, LinkedIn, Coimbatore"],
+    "pictures": ["assets/images/profile.jpg (portrait)"],
+    "absent": ["project screenshots or repos", "logos", "quotes/testimonials", "metrics beyond GPA/dates given"]
+  },
+  "brief_inferred": {
+    "audience": "recruiters, internship screeners, collaborators",
+    "use": "hire / get in touch; secondary: download resume",
+    "tone": "Specimen editorial (dealt 1/3), replacing stock indigo"
+  }
+}

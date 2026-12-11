@@ -6,6 +6,9 @@
     <meta name="description" content="Sriram R is an AI and Data Science student at Anna University Regional Campus, Coimbatore, building machine-learning, IoT and web projects.">
     <title>Sriram R - AI & Data Science Student</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
@@ -101,7 +104,7 @@
             </div>
         </section>
 
-        <section id="skills" class="section">
+        <section id="skills" class="section section--band">
             <div class="container">
                 <div class="sec-head"><h2 class="section-title">Technical Skills</h2></div>
                 <div class="skills-grid">
@@ -258,10 +261,12 @@
             </div>
             <!-- Add more project cards -->
             </div>
-            <div style="text-align: center; margin-top: 2rem;">
-                <button class="button" onclick="filterProjects('all')">All</button>
-                <button class="button" onclick="filterProjects('ml')">ML</button>
-                <button class="button" onclick="filterProjects('iot')">IoT</button>
+            <div class="project-filters">
+                <div class="filter-group">
+                <button class="button is-active" aria-pressed="true" onclick="filterProjects('all')">All</button>
+                <button class="button" aria-pressed="false" onclick="filterProjects('ml')">ML</button>
+                <button class="button" aria-pressed="false" onclick="filterProjects('iot')">IoT</button>
+                </div>
             </div>
         </div>
         </section>

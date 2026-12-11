@@ -1,45 +1,36 @@
-/* Projects Section Styles */
-#project-list .skill-category {
-  margin-bottom: 1.5rem;
+/* Projects — ink buttons, bordered square filter segment */
+#project-list .skill-category { margin-bottom: 0; }
+#project-list .skill-category p { line-height: 1.6; }
+.project-filters { display: flex; justify-content: center; margin-top: var(--space-xl); }
+.filter-group {
+  display: inline-flex;
+  border: var(--rule-hair) solid var(--color-ink);
+  border-radius: var(--radius-card);
 }
 .button {
   display: inline-block;
-  padding: 12px 28px;
-  border-radius: 30px;
-  font-size: 1rem;
-  font-weight: 600;
+  padding: var(--space-sm) var(--space-lg);
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  font-weight: 500;
   text-align: center;
   text-decoration: none;
-  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  transition: background-color var(--dur-short) ease, color var(--dur-short) ease, opacity var(--dur-short) ease;
   cursor: pointer;
-  border: none;
-  background: var(--accent);
-  color: var(--on-accent);
-  box-shadow: var(--shadow-btn);
-  position: relative;
-  overflow: hidden;
+  border: var(--rule-hair) solid var(--color-ink);
+  border-radius: var(--radius-card);
+  background: transparent;
+  color: var(--color-ink);
 }
-.button:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-btn-hover);
-  background: var(--accent-deep);
+.filter-group .button {
+  background: transparent;
+  color: var(--color-ink);
+  border: 0;
 }
-
-/* Mobile Responsive */
+.filter-group .button + .button { border-left: var(--rule-hair) solid var(--color-ink); }
+.filter-group .button:hover { background: var(--color-paper-2); }
+.filter-group .button.is-active { background: var(--color-ink); color: var(--color-paper); }
+.button:hover { background: var(--color-paper-2); color: var(--color-ink); }
 @media (max-width: 768px) {
-  #project-list .skill-category {
-    margin-bottom: 1.2rem;
-  }
-  .button {
-    padding: 12px 24px;
-    font-size: 0.9rem;
-    margin: 0.3rem;
-  }
-}
-@media (max-width: 480px) {
-  .button {
-    padding: 8px 20px;
-    font-size: 0.85rem;
-    margin: 0.2rem;
-  }
+  .button { padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); }
 }

@@ -1,7 +1,7 @@
-/* Footer Styles */
+/* Footer — ink band, one centred line */
 footer {
-  background: var(--ink);
-  color: var(--on-accent);
+  background: var(--color-ink);
+  color: var(--color-paper);
   text-align: center;
-  padding: 2rem 0;
+  padding: var(--space-lg) 0;
 }

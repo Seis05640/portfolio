@@ -1,71 +1,29 @@
-/* Contact Section Styles */
-.contact-content {
-  text-align: center;
-  max-width: 600px;
-  margin: 0 auto;
-}
+/* Contact — hairline cells, ink-fill hover, icons follow text colour */
+.contact-content { max-width: 44rem; margin: 0 auto; }
+.contact-content > p { color: var(--color-ink-2); line-height: 1.65; text-align: center; }
 .contact-info {
   display: flex;
   justify-content: center;
-  gap: 2rem;
-  margin-top: 2rem;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
   flex-wrap: wrap;
 }
 .contact-item {
-  background: var(--surface-alt);
-  padding: 1.5rem;
-  border-radius: 15px;
-  border: 2px solid var(--border);
+  background: var(--color-paper);
+  padding: var(--space-md) var(--space-lg);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  border-radius: var(--radius-card);
   text-decoration: none;
-  color: var(--ink);
-  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-  min-width: 200px;
+  color: var(--color-ink);
+  min-width: 13rem;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--space-sm);
+  transition: background-color var(--dur-short) ease, color var(--dur-short) ease;
 }
-.contact-item:hover {
-  background: var(--accent);
-  color: var(--on-accent);
-  transform: translateY(-5px);
-}
-.contact-item:hover i {
-  color: var(--on-accent);
-}
-.ic-phone { color: var(--icon-phone); }
-.ic-mail { color: var(--icon-mail); }
-.ic-github { color: var(--icon-github); }
-.ic-linkedin { color: var(--icon-linkedin); }
-.ic-pin { color: var(--icon-mail); }
-
-/* Mobile Responsive */
+.contact-item i { color: currentColor; }
+.contact-item:hover { background: var(--color-ink); color: var(--color-paper); }
 @media (max-width: 768px) {
-  .contact-content {
-    max-width: 100%;
-    padding: 0 1rem;
-  }
-  .contact-info {
-    flex-direction: column;
-    align-items: center;
-    gap: 1.5rem;
-    margin-top: 1.5rem;
-  }
-  .contact-item {
-    min-width: 250px;
-    padding: 1.2rem;
-    justify-content: center;
-  }
-}
-@media (max-width: 480px) {
-  .contact-info {
-    gap: 1rem;
-  }
-  .contact-item {
-    min-width: 200px;
-    padding: 1rem;
-    font-size: 0.9rem;
-  }
-  .contact-item i {
-    font-size: 1.1rem;
-  }
+  .contact-info { flex-direction: column; align-items: stretch; }
+  .contact-item { justify-content: center; }
 }
